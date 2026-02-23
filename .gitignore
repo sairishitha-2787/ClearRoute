@@ -1,0 +1,57 @@
+# ── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+venv/
+ENV/
+pip-wheel-metadata/
+
+# ── Jupyter ──────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Large ML model files (regenerate by running modules) ─────────────────
+# XGBoost + LR are small and tracked; RF daily/weekly are 30-200 MB each
+outputs/models/rf_daily_*.pkl
+outputs/models/rf_weekly_*.pkl
+
+# ── Node / Landing page ──────────────────────────────────────────────────
+landing/node_modules/
+landing/dist/
+landing/.vite/
+landing/.cache/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── OS ───────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Secrets ──────────────────────────────────────────────────────────────
+.env
+.env.*
+secrets.py

@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply antialiased;
+    /* Soft pink-teal-sage page background */
+    background: linear-gradient(135deg, #fff0f6 0%, #f0fdfb 50%, #f4faf0 100%);
+    min-height: 100vh;
+    color: #0F172A;
+  }
+}
+
+@layer utilities {
+  /* Glass */
+  .glass {
+    background: rgba(255, 255, 255, 0.30);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.50);
+  }
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.50);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+  }
+
+  /* Animated gradient text — pink → teal → sage */
+  .text-gradient {
+    background: linear-gradient(90deg, #FF6FAF, #14B8A6, #9DC08B, #FF6FAF);
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientX 4s linear infinite;
+  }
+
+  /* Glows */
+  .glow-pink {
+    box-shadow: 0 0 36px rgba(255, 111, 175, 0.28), 0 8px 24px rgba(255, 111, 175, 0.14);
+  }
+  .glow-teal {
+    box-shadow: 0 0 36px rgba(20, 184, 166, 0.28), 0 8px 24px rgba(20, 184, 166, 0.14);
+  }
+
+  /* Icon glow on hover */
+  .icon-glow-pink { filter: drop-shadow(0 0 6px rgba(255, 111, 175, 0.7)); }
+  .icon-glow-teal { filter: drop-shadow(0 0 6px rgba(20, 184, 166, 0.7)); }
+}
+
+/* Gradient-X keyframe (also declared here for CSS-only usage) */
+@keyframes gradientX {
+  0%, 100% { background-position: 0% 50%; }
+  50%       { background-position: 100% 50%; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #FF6FAF, #14B8A6);
+  border-radius: 2px;
+}
